@@ -13,7 +13,7 @@ export const metadata = {
 };
 
 const HOW = [
-  ["Pick a roadmap", "Four guides, from placement tracks to SQL drills."],
+  ["Pick a roadmap", "Four interactive guides, from placement tracks to SQL drills."],
   ["Tick it off", "Mark topics, questions and problems done as you finish them."],
   ["Save for later", "Star anything you want to come back to."],
   ["Pick up where you left off", "Progress stays in your browser. No sign-up needed."],
@@ -41,7 +41,7 @@ export default function RoadmapsHub() {
               Learn it in <Circled now delay={900}>order.</Circled>
             </h1>
             <p className="lift-now mt-7 max-w-[56ch] text-[clamp(1.05rem,1.35vw,1.2rem)] leading-relaxed text-ink-2" style={{ "--d": "240ms" }}>
-              Four roadmaps put together by the club, rebuilt as pages you can work through:{" "}
+              Four interactive roadmaps put together by the club, rebuilt as pages you can work through:{" "}
               <strong className="tnum font-bold text-ink">{total.toLocaleString("en-IN")}</strong> topics, questions and problems, each with
               its resource, answer or solution one click away.
             </p>
