@@ -9,7 +9,6 @@ import Hero from "@/components/Hero";
 import InkObserver from "@/components/InkObserver";
 import Pillars from "@/components/Pillars";
 import RoadmapsTeaser from "@/components/RoadmapsTeaser";
-import Team from "@/components/Team";
 import Vision from "@/components/Vision";
 
 export default function Home() {
@@ -32,7 +31,6 @@ export default function Home() {
         <Events />
         <RoadmapsTeaser />
         <Vision />
-        <Team />
       </main>
       <Closing />
       <InkObserver />

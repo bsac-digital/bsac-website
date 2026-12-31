@@ -73,7 +73,7 @@ export default function Closing() {
         <div className="mt-16 flex flex-wrap items-center justify-between gap-3 border-t border-rule pt-6 text-sm text-ink-3">
           <p>© {"2026"} Business Strategy and Analytics Club, MNNIT Allahabad</p>
           <Link
-            href="/#web-team"
+            href="/teams#web-team"
             className="group inline-flex items-center gap-2 font-hand text-lg text-ink-2 no-underline"
             data-ink
           >

@@ -13,6 +13,11 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const isCurrent = (href) => !href.includes("#") && pathname?.startsWith(href);
+  const isTeamsLink = (href) => href === "/teams";
+  const scrollTeamsToTop = (href) => {
+    if (!isTeamsLink(href)) return;
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  };
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -54,6 +59,8 @@ export default function Header() {
               <li key={item.href}>
                 <Link
                   href={item.href}
+                  scroll={isTeamsLink(item.href) ? false : undefined}
+                  onClick={() => scrollTeamsToTop(item.href)}
                   aria-current={isCurrent(item.href) ? "page" : undefined}
                   className={`mark-hover pb-0.5 text-ink no-underline ${isCurrent(item.href) ? "!bg-[length:100%_0.32em]" : ""}`}
                 >
@@ -100,7 +107,11 @@ export default function Header() {
             <li key={item.href} className="border-b border-rule last:border-0">
               <Link
                 href={item.href}
-                onClick={() => setOpen(false)}
+                scroll={isTeamsLink(item.href) ? false : undefined}
+                onClick={() => {
+                  scrollTeamsToTop(item.href);
+                  setOpen(false);
+                }}
                 aria-current={isCurrent(item.href) ? "page" : undefined}
                 className={`block py-3.5 font-display text-2xl font-extrabold tracking-tight no-underline ${
                   isCurrent(item.href) ? "text-marker-deep" : "text-ink"
